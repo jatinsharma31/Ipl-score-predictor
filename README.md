@@ -72,6 +72,8 @@ Interestingly, Linear Regression performed slightly better on RMSE and R². This
 
 ![IPL Score Predictor Dashboard](screenshots/ipl-dashboard.png)
 
+![IPL Score Prediction Result](screenshots/prediction_results.png)
+
 I used Streamlit to build a dashboard where users can enter match details and get a score prediction.
 
 The dashboard includes:
