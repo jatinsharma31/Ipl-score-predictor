@@ -1,0 +1,5 @@
+# Large datasets
+data/processed/*.csv
+
+# Trained model files
+models/*.pkl
